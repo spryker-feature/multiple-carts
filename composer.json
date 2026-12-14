@@ -9,12 +9,12 @@
         "php": ">=8.2",
         "spryker-shop/multi-cart-page": "^2.9.0",
         "spryker-shop/multi-cart-widget": "^1.11.0",
-        "spryker/multi-cart": "^1.17.0",
+        "spryker/multi-cart": "^1.18.0",
         "spryker/multi-cart-data-import": "^0.1.2"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
